@@ -1,0 +1,366 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Macaroni & Cheese</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+
+<body>
+
+  <main class="page">
+
+    <!-- PAGE HEADING -->
+    <header class="page-heading"></header>
+
+    <!-- RECIPE CARD -->
+    <article
+      class="recipe-card"
+      itemscope
+      itemtype="https://schema.org/Recipe"
+    >
+
+      <!-- RESPONSIVE SVG FRAME -->
+      <svg
+        class="ribbon-frame"
+        viewBox="0 0 1200 1000"
+        preserveAspectRatio="none"
+        aria-hidden="true"
+      >
+        <defs>
+          <path
+            id="frame-path"
+            d="
+              M 150 175
+              C 95 120, 130 78, 205 112
+              C 270 145, 300 180, 365 145
+              C 405 122, 385 80, 365 65
+              C 345 50, 325 75, 335 102
+              C 345 128, 370 138, 395 127
+              C 445 105, 475 70, 600 78
+              C 725 70, 755 105, 805 127
+              C 830 138, 855 128, 865 102
+              C 875 75, 855 50, 835 65
+              C 815 80, 795 122, 835 145
+              C 900 180, 930 145, 995 112
+              C 1070 78, 1105 120, 1050 175
+              C 1015 210, 1020 265, 1045 305
+              C 1070 345, 1095 325, 1105 295
+              C 1115 265, 1145 280, 1135 315
+              C 1125 350, 1085 355, 1070 385
+              C 1050 425, 1075 455, 1100 470
+              C 1125 485, 1125 520, 1105 535
+              C 1085 550, 1055 530, 1070 505
+              C 1085 480, 1115 480, 1135 505
+              C 1155 530, 1130 575, 1110 615
+              C 1090 655, 1100 700, 1125 735
+              C 1150 770, 1130 815, 1095 805
+              C 1060 795, 1065 760, 1090 755
+              C 1115 750, 1130 770, 1115 790
+              C 1095 815, 1050 810, 1025 785
+              C 1000 760, 965 765, 930 780
+              C 885 800, 840 815, 800 800
+              C 760 785, 720 770, 680 790
+              C 640 810, 600 800, 560 785
+              C 520 770, 480 785, 440 800
+              C 400 815, 355 800, 310 780
+              C 275 765, 240 760, 215 785
+              C 190 810, 145 815, 125 790
+              C 110 770, 125 750, 150 755
+              C 175 760, 180 795, 145 805
+              C 110 815, 90 770, 115 735
+              C 140 700, 150 655, 130 615
+              C 110 575, 85 530, 105 505
+              C 125 480, 155 480, 170 505
+              C 185 530, 155 550, 135 535
+              C 115 520, 115 485, 140 470
+              C 165 455, 190 425, 170 385
+              C 155 355, 115 350, 105 315
+              C 95 280, 125 265, 135 295
+              C 145 325, 170 345, 195 305
+              C 220 265, 225 210, 190 175
+              C 155 140, 110 145, 150 175
+              Z
+            "
+          />
+        </defs>
+
+        <!-- Yellow paint -->
+        <use href="#frame-path" class="ribbon-yellow" />
+
+        <!-- Main black line -->
+        <use href="#frame-path" class="ribbon-black" />
+
+        <!-- Secondary sketch -->
+        <use href="#frame-path" class="ribbon-sketch" transform="translate(2 1)" />
+
+        <!-- TOP BOW -->
+        <path
+          class="ribbon-yellow"
+          d="
+            M 600 78
+            C 550 40, 475 25, 425 47
+            C 385 65, 390 108, 425 123
+            C 470 140, 540 108, 600 78
+            C 660 108, 730 140, 775 123
+            C 810 108, 815 65, 775 47
+            C 725 25, 650 40, 600 78
+          "
+        />
+
+        <path
+          class="ribbon-black"
+          d="
+            M 600 78
+            C 550 40, 475 25, 425 47
+            C 385 65, 390 108, 425 123
+            C 470 140, 540 108, 600 78
+            C 660 108, 730 140, 775 123
+            C 810 108, 815 65, 775 47
+            C 725 25, 650 40, 600 78
+          "
+        />
+
+        <!-- Bow tails -->
+        <path
+          class="ribbon-black"
+          d="
+            M 600 78
+            C 615 145, 645 180, 680 170
+            C 705 162, 730 145, 765 130
+          "
+        />
+
+        <path
+          class="ribbon-black"
+          d="
+            M 600 78
+            C 585 145, 555 180, 520 170
+            C 495 162, 470 145, 435 130
+          "
+        />
+
+        <path
+          class="ribbon-yellow"
+          d="
+            M 600 78
+            C 615 145, 645 180, 680 170
+            C 705 162, 730 145, 765 130
+          "
+        />
+
+        <path
+          class="ribbon-yellow"
+          d="
+            M 600 78
+            C 585 145, 555 180, 520 170
+            C 495 162, 470 145, 435 130
+          "
+        />
+
+      </svg>
+
+
+      <!-- RECIPE HERO -->
+      <div class="recipe-intro">
+
+        <!-- PHOTO -->
+        <div class="photo-wrap">
+          <img
+            class="recipe-photo"
+            src="/images/macaronicheesecreamy.png"
+            alt="Creamy macaroni and cheese"
+            itemprop="image"
+          />
+        </div>
+
+        <!-- INTRO -->
+        <div>
+          <h2 class="recipe-title" itemprop="name">
+            Iolani's Macaroni and Cheese Recipe
+          </h2>
+
+          <div class="title-line"></div>
+
+          <p class="description" itemprop="description">
+            This is my go-to Macaroni and Cheese recipe. It's quick, easy, delicious, calls for ingredients that you likely already have on-hand, and requires essentially zero culinary skill to make. Powdered cheese, Who?
+          </p>
+
+          <!-- META -->
+          <div class="recipe-meta">
+
+            <!-- PREP -->
+            <div class="meta">
+              <div class="meta-icon">◷</div>
+              <strong itemprop="prepTime">15 mins</strong>
+              <span>Prep Time</span>
+            </div>
+
+            <!-- COOK -->
+            <div class="meta">
+              <div class="meta-icon">♨</div>
+              <strong itemprop="cookTime">25 mins</strong>
+              <span>Cook Time</span>
+            </div>
+
+            <!-- SERVINGS -->
+            <div class="meta">
+              <div class="meta-icon">♥</div>
+              <div class="servings-control">
+                <button
+                  type="button"
+                  id="decreaseServings"
+                  aria-label="Decrease servings"
+                >
+                  −
+                </button>
+
+                <strong
+                  id="servingsDisplay"
+                  class="servings-number"
+                  itemprop="recipeYield"
+                  aria-live="polite"
+                >
+                  2 servings
+                </strong>
+
+                <button
+                  type="button"
+                  id="increaseServings"
+                  aria-label="Increase servings"
+                >
+                  +
+                </button>
+              </div>
+              <span>Servings</span>
+            </div>
+
+          </div>
+
+        </div>
+
+      </div>
+
+
+      <!-- FULL RECIPE -->
+      <div class="full-recipe" id="recipe">
+
+        <!-- INGREDIENTS -->
+        <section>
+          <h2 class="section-title">Ingredients</h2>
+
+          <ul class="ingredients">
+            <li itemprop="recipeIngredient" data-base-amount="5.333" data-unit="oz">
+              <span class="name">Elbow Macaroni or Conchiglie Pasta</span>
+              <span class="amount">5 ⅓ oz</span>
+            </li>
+
+            <li itemprop="recipeIngredient" data-base-amount="1.333" data-unit="tbsp">
+              <span class="name">Butter</span>
+              <span class="amount">1 ⅓ tbsp</span>
+            </li>
+
+            <li itemprop="recipeIngredient" data-base-amount="1.333" data-unit="tbsp">
+              <span class="name">All-purpose flour</span>
+              <span class="amount">1 ⅓ tbsp</span>
+            </li>
+
+            <li itemprop="recipeIngredient" data-base-amount="1" data-unit="cups">
+              <span class="name">Whole milk</span>
+              <span class="amount">1 cups</span>
+            </li>
+
+            <li itemprop="recipeIngredient" data-base-amount="0.667" data-unit="cups">
+              <span class="name">Cheddar cheese</span>
+              <span class="amount">⅔ cups</span>
+            </li>
+
+            <li itemprop="recipeIngredient" data-base-amount="0.333" data-unit="tsp">
+              <span class="name">Garlic powder</span>
+              <span class="amount">⅓ tsp</span>
+            </li>
+
+            <li itemprop="recipeIngredient" data-base-amount="0.333" data-unit="tsp">
+              <span class="name">Salt</span>
+              <span class="amount">⅓ tsp</span>
+            </li>
+
+            <li itemprop="recipeIngredient" data-base-amount="0.167" data-unit="tsp">
+              <span class="name">Black pepper</span>
+              <span class="amount">⅙ tsp</span>
+            </li>
+
+            <li itemprop="recipeIngredient" data-base-amount="0.333" data-unit="cup">
+              <span class="name"><i>Optional</i>: Gruyère cheese</span>
+              <span class="amount">⅓ cup</span>
+            </li>
+
+            <li itemprop="recipeIngredient" data-base-amount="0.167" data-unit="cup">
+              <span class="name"><i>Optional</i>: Breadcrumbs</span>
+              <span class="amount">⅙ cup</span>
+            </li>
+          </ul>
+        </section>
+
+
+        <!-- INSTRUCTIONS -->
+        <section>
+          <h2 class="section-title">Method</h2>
+
+          <ol class="instructions" itemprop="recipeInstructions">
+            <li>
+              Bring a large pot of salted water to a boil. Cook the pasta until just al dente. Drain and set aside.
+            </li>
+
+            <li>
+              Melt the butter in the same pot (less dishes) over medium heat. Add milk and watch for small bubbles to form around the edges. Should take about 1-2 minutes.
+            </li>
+
+            <li>
+              Add flour and whisk until smooth. Continue cooking until the sauce thickens.
+            </li>
+
+            <li>
+              Remove the sauce from the heat and stir in cheese (and dry seasonings) until completely melted and creamy.
+            </li>
+
+            <li>
+              Add the cooked pasta and gently fold everything together until every noodle is coated in the cheese sauce. Add more salt if necessary.
+            </li>
+
+            <li>
+              <i>Optional</i>: Transfer to a baking dish, sprinkle with breadcrumbs, and bake at 375°F until golden and bubbling.
+            </li>
+          </ol>
+        </section>
+
+      </div>
+
+
+      <!-- NOTE -->
+      <aside class="recipe-notes">
+        <h3>Extra Tips</h3>
+        <ul>
+          <li>Feel free to add other cheeses, onion powder, cayenne, smoked paprika, dijon mustard, fresh herbs, a protein or two— whatever your heart desires, babe.</li>
+
+          <li>Hot take, but I prefer Conchiglie pasta shells over Macaroni. Why? Because shell-shaped pasta scoops up more sauce with every bite— and I'm a saucy lady.</li>
+
+          <li>For the creamiest macaroni and cheese: <br><b>a)</b> add a ton of butter— like, just don't even measure it.<br><b>b)</b> grate the cheese yourself rather than using pre-shredded cheese. It melts much more smoothly into the sauce.</li>
+        </ul>
+      </aside>
+
+    </article>
+
+
+    <!-- FOOTER (OUTSIDE FRAME) -->
+    <footer class="recipe-footer">
+
+Built by <a href="https://iolanilee.ca/">Iolani Lee</a>. Open Sourced on <a href="https://github.com/iolanilee">GitHub</a>.
+    </footer>
+
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
