@@ -537,6 +537,10 @@ a:focus-visible {
     display: none;
   }
 
+  body {
+    background-color: var(--ribbon);
+  }
+
   /* Clean card presentation without oversized frame padding */
   .recipe-card {
     padding: 28px 18px 24px;
