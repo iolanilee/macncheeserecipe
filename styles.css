@@ -37,9 +37,7 @@ input {
 
 
 
-/* =========================================
-   LINK DECORATIONS
-========================================= */
+/* LINK DECORATIONS */
 
 a {
   color: var(--ink);
@@ -60,9 +58,7 @@ a:focus-visible {
 }
 
 
-/* =========================================
-    PAGE
-========================================= */
+/* PAGE */
 
 .page {
   width: min(1380px, 100%);
@@ -94,9 +90,7 @@ a:focus-visible {
 }
 
 
-/* =========================================
-    RECIPE CARD
-========================================= */
+/* RECIPE CARD */
 
 .recipe-card {
   position: relative;
@@ -113,9 +107,7 @@ a:focus-visible {
 }
 
 
-/* =========================================
-    RESPONSIVE SVG FRAME
-========================================= */
+/* RESPONSIVE SVG FRAME */
 
 .ribbon-frame {
   position: absolute;
@@ -156,9 +148,7 @@ a:focus-visible {
 }
 
 
-/* =========================================
-    RECIPE INTRO - TOP PORTION
-========================================= */
+/* RECIPE INTRO - TOP PORTION */
 
 .recipe-intro {
   width: 100%;
@@ -172,9 +162,7 @@ a:focus-visible {
 }
 
 
-/* =========================================
-    PHOTO
-========================================= */
+/* FOOD PHOTO */
 
 .photo-wrap {
   position: relative;
@@ -214,9 +202,7 @@ a:focus-visible {
 }
 
 
-/* =========================================
-    TITLE
-========================================= */
+/* TITLE */
 
 .recipe-title {
   margin: 0;
@@ -249,9 +235,7 @@ a:focus-visible {
 }
 
 
-/* =========================================
-    META
-========================================= */
+/* META */
 
 .recipe-meta {
   display: grid;
@@ -285,9 +269,7 @@ a:focus-visible {
 }
 
 
-/* =========================================
-    SERVINGS CONTROL
-========================================= */
+/* SERVINGS CONTROL */
 
 .servings-control {
   display: flex;
@@ -332,9 +314,7 @@ a:focus-visible {
 }
 
 
-/* =========================================
-    FULL RECIPE
-========================================= */
+/* FULL RECIPE */
 
 .full-recipe {
   width: 100%;
@@ -355,9 +335,7 @@ a:focus-visible {
 }
 
 
-/* =========================================
-    INGREDIENTS
-========================================= */
+/* INGREDIENTS */
 
 .ingredients {
   list-style: none;
@@ -387,9 +365,7 @@ a:focus-visible {
 }
 
 
-/* =========================================
-    INSTRUCTIONS
-========================================= */
+/* COOKING INSTRUCTIONS */
 
 .instructions {
   margin: 0;
@@ -423,9 +399,7 @@ a:focus-visible {
 }
 
 
-/* =========================================
-    NOTES
-========================================= */
+/* NOTES SECTION */
 
 .recipe-notes {
   width: 100%;
@@ -459,9 +433,7 @@ a:focus-visible {
 }
 
 
-/* =========================================
-    FOOTER (OUTSIDE FRAME)
-========================================= */
+/* FOOTER */
 
 .recipe-footer {
   width: 100%;
@@ -473,9 +445,7 @@ a:focus-visible {
 }
 
 
-/* =========================================
-    TABLET RESPONSIVENESS (≤ 800px)
-========================================= */
+/* TABLET ≤ 800px */
 
 @media (max-width: 800px) {
   .page {
@@ -526,10 +496,7 @@ a:focus-visible {
 }
 
 
-/* =========================================
-    MOBILE RESPONSIVENESS (≤ 640px)
-    - Removes SVG Frame & adjusts inner card
-========================================= */
+/* MOBILE ≤ 640px */
 
 @media (max-width: 640px) {
   /* Hide SVG frame completely on mobile */
